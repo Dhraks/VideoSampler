@@ -1,0 +1,24 @@
+## ── Build outputs ──────────────────────────────────────────────
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+
+## ── Local publish / distribution artifacts (regenerated, large) ─
+/publish/
+/stage/
+/VideoSampler-Standalone/
+*.zip
+
+## ── Bundled FFmpeg binaries (downloaded separately — see README) ─
+/ffmpeg/
+**/ffmpeg/*.exe
+
+## ── Runtime / logs ─────────────────────────────────────────────
+crash.log
+
+## ── Editor / OS / tooling ──────────────────────────────────────
+.claude/
+Thumbs.db
+desktop.ini

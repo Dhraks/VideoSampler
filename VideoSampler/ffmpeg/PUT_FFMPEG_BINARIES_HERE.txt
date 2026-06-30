@@ -1,0 +1,12 @@
+Place ffmpeg.exe and ffprobe.exe in THIS folder.
+
+Download (Windows):
+  https://www.gyan.dev/ffmpeg/builds/  ->  ffmpeg-release-essentials.zip
+
+Open the zip, go into the "bin" subfolder, and copy:
+  - ffmpeg.exe
+  - ffprobe.exe
+into this /ffmpeg/ folder.
+
+These files are copied next to the build output automatically
+(CopyToOutputDirectory = Always) and are required for the app to run.
